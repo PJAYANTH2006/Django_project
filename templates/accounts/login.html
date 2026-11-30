@@ -28,23 +28,7 @@
                         <button type="submit" class="btn btn-primary w-100 py-2 mt-2">Sign In</button>
                     </form>
 
-                    <!-- Fast Demo Switcher -->
-                    <div class="border-top pt-3 mt-4">
-                        <div class="small fw-semibold text-muted mb-2">Fast Autofill for Evaluation:</div>
-                        <div class="d-flex flex-column gap-1">
-                            <button type="button" class="btn btn-sm btn-outline-secondary text-start py-1 px-2" onclick="fillDemo('rahul_cse', 'student123')">
-                                <span class="fw-bold text-dark">Student Demo:</span> <span class="text-muted">rahul_cse</span>
-                            </button>
-                            <button type="button" class="btn btn-sm btn-outline-secondary text-start py-1 px-2" onclick="fillDemo('nexas_tech', 'company123')">
-                                <span class="fw-bold text-dark">Recruiter Demo:</span> <span class="text-muted">nexas_tech</span>
-                            </button>
-                            <button type="button" class="btn btn-sm btn-outline-secondary text-start py-1 px-2" onclick="fillDemo('faculty_admin', 'admin123')">
-                                <span class="fw-bold text-dark">Faculty Demo:</span> <span class="text-muted">faculty_admin</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="text-center mt-4 pt-2 border-top">
+                    <div class="text-center mt-4 pt-3 border-top">
                         <span class="text-muted small">Need an account?</span>
                         <a href="{% url 'accounts:register' %}" class="small fw-semibold text-decoration-none ms-1">Register here</a>
                     </div>
@@ -53,11 +37,4 @@
         </div>
     </div>
 </div>
-
-<script>
-function fillDemo(username, password) {
-    document.getElementById('usernameInput').value = username;
-    document.getElementById('passwordInput').value = password;
-}
-</script>
 {% endblock %}
